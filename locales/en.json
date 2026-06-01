@@ -1,0 +1,18 @@
+{
+    "testing": "Testing",
+    "welcome": "Welcome to our application!",
+    "bookdeletedsuccessfully": "Book deleted successfully",
+    "booknotfound": "Book not found",
+    "bookupdatedsuccessfully": "Book updated successfully",
+    "bookcreatedsuccessfully": "Book created successfully",
+    "booknamevalidation": "Book name must be between {{min}} and {{max}} characters long",
+    "booknameisrequired": "Book name is required",
+    "countinstockisrequired": "Count in stock is required",
+    "countinstockvalidation": "Count in stock must be between 0 and 1000",
+    "priceisrequired": "Price is required",
+    "pricevalidation": "Price must be between 0 and 10000",
+    "imageisrequired": "Image must be a valid URL",
+    "imagevalidation": "Image must be a valid image URL",
+    "booknameupdatevalidation": "Book name must be between 2 and 100 characters long",
+    "invalidbookid": "Invalid book ID"
+}

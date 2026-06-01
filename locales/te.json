@@ -1,0 +1,18 @@
+{
+  "testing": "పరీక్ష",
+  "welcome": "మా అప్లికేషన్‌కు స్వాగతం!",
+  "bookdeletedsuccessfully": "పుస్తకం విజయవంతంగా తొలగించబడింది",
+  "booknotfound": "పుస్తకం కనుగొనబడలేదు",
+  "bookupdatedsuccessfully": "పుస్తకం విజయవంతంగా నవీకరించబడింది",
+  "bookcreatedsuccessfully": "పుస్తకం విజయవంతంగా సృష్టించబడింది",
+  "booknamevalidation": "పుస్తకం పేరు {{min}} మరియు {{max}} అక్షరాల మధ్య ఉండాలి",
+  "booknameisrequired": "పుస్తకం పేరు తప్పనిసరి",
+  "countinstockisrequired": "స్టాక్‌లో ఉన్న సంఖ్య తప్పనిసరి",
+  "countinstockvalidation": "స్టాక్‌లో ఉన్న సంఖ్య 0 మరియు 1000 మధ్య ఉండాలి",
+  "priceisrequired": "ధర తప్పనిసరి",
+  "pricevalidation": "ధర 0 మరియు 10000 మధ్య ఉండాలి",
+  "imageisrequired": "చిత్రం సరైన URL అయి ఉండాలి",
+  "imagevalidation": "చిత్రం సరైన ఇమేజ్ URL అయి ఉండాలి",
+  "booknameupdatevalidation": "పుస్తకం పేరు 2 మరియు 100 అక్షరాల మధ్య ఉండాలి",
+  "invalidbookid": "చెల్లని పుస్తక ID"
+}

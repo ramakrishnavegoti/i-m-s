@@ -1,0 +1,18 @@
+{
+  "testing": "Test",
+  "welcome": "Benvenuto nella nostra applicazione!",
+  "bookdeletedsuccessfully": "Libro eliminato con successo",
+  "booknotfound": "Libro non trovato",
+  "bookupdatedsuccessfully": "Libro aggiornato con successo",
+  "bookcreatedsuccessfully": "Libro creato con successo",
+  "booknamevalidation": "Il nome del libro deve contenere tra {{min}} e {{max}} caratteri",
+  "booknameisrequired": "Il nome del libro è obbligatorio",
+  "countinstockisrequired": "La quantità in magazzino è obbligatoria",
+  "countinstockvalidation": "La quantità in magazzino deve essere compresa tra 0 e 1000",
+  "priceisrequired": "Il prezzo è obbligatorio",
+  "pricevalidation": "Il prezzo deve essere compreso tra 0 e 10000",
+  "imageisrequired": "L'immagine deve essere un URL valido",
+  "imagevalidation": "L'immagine deve essere un URL immagine valido",
+  "booknameupdatevalidation": "Il nome del libro deve contenere tra 2 e 100 caratteri",
+  "invalidbookid": "ID libro non valido"
+}

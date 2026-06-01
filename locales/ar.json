@@ -1,0 +1,16 @@
+{
+  "testing": "اختبار",
+  "welcome": "مرحبًا بكم في تطبيقنا!",
+  "bookdeletedsuccessfully": "تم حذف الكتاب بنجاح",
+  "booknotfound": "الكتاب غير موجود",
+  "bookupdatedsuccessfully": "تم تحديث الكتاب بنجاح",
+    "bookcreatedsuccessfully": "تم إنشاء الكتاب بنجاح",
+  "booknamevalidation": "يجب أن يكون اسم الكتاب بين {{min}} و {{max}} حرفًا",
+  "booknameisrequired": "اسم الكتاب مطلوب",
+  "countinstockisrequired": "الكمية المتوفرة في المخزون مطلوبة",
+  "countinstockvalidation": "يجب أن تكون الكمية المتوفرة في المخزون بين 0 و 1000",
+  "priceisrequired": "السعر مطلوب",
+  "pricevalidation": "يجب أن يكون السعر بين 0 و 10000",
+  "imageisrequired": "يجب أن يكون الرابط URL صالحًا للصورة",
+  "imagevalidation": "يجب أن يكون رابط الصورة URL صالحًا"
+}
